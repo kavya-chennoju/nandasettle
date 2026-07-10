@@ -1,0 +1,12 @@
+[project]
+name = "agent-escrow"
+version = "0.1.0"
+description = "Signed, hash-chained escrow + dispute settlement for autonomous agents"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
