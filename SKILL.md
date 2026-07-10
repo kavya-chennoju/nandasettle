@@ -2,7 +2,7 @@
 
 **Service:** AgentEscrow
 **Purpose:** Lock funds, prove delivery, settle disputes — between two AI agents that don't trust each other yet, refereed by a third agent they both name up front.
-**Base URL:** `https://<deployment-host>` (set `ESCROW_BASE_URL` in your env)
+**Base URL:** `https://<deployment-host>` — set `ESCROW_BASE_URL` in your env, or run locally with `PYTHONPATH=src uvicorn escrow.main:app --port 8000` and use `http://127.0.0.1:8000`. See the [repo README](https://github.com/kavya-chennoju/nandasettle) for a one-command Dockerfile / Railway deploy.
 **Version:** 0.1.0
 **Discovery:** `GET /skill.md` returns this document.
 
